@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "PowerShell(python --version; python3 --version; where.exe python)",
+      "WebFetch(domain:github.com)",
+      "PowerShell(irm https://raw.githubusercontent.com/JuliusBrussee/caveman/main/install.ps1 | iex)",
+      "PowerShell(npm *)",
+      "Bash(npm *)",
+      "Bash(git clone *)",
+      "Bash(claude mcp *)"
+    ]
+  }
+}
